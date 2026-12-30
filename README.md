@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="LtoR icon"></p>
 <h1 align="center">LtoR</h1>
 <p align="center">A motion design editor for the browser that exports to React, Flutter and Android.</p>
 
