@@ -4,6 +4,8 @@
 
 <p align="center"><img src="assets/screen-1.png" width="820" alt="The editor"></p>
 
+**[Live demo](https://ltor-gamma.vercel.app)**
+
 ## Features
 
 - Vector drawing with a pen tool and SVG import
