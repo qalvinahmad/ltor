@@ -6,12 +6,13 @@ LtoR is a motion design editor for the browser that exports to React, Flutter an
 
 - [Try it](#try-it)
 - [Features](#features)
+- [Limits](#limits)
 - [Platforms and technology](#platforms-and-technology)
 - [Source code](#source-code)
 
 ## Try it
 
-- Open the [live demo](https://ltor-gamma.vercel.app) in a browser.
+- Open [LtoR](https://ltor-gamma.vercel.app) in a browser. The editor is under `/app/`.
 - Watch the [promo video](../assets/demo.mp4).
 - See the screenshots in the [README](../README.md).
 
@@ -21,7 +22,15 @@ LtoR is a motion design editor for the browser that exports to React, Flutter an
 - Bones, weights and two-bone IK
 - Timeline with easing, onion skin and looping
 - State machine with inputs, cross-fades and live preview
+- Data fields that become typed properties in the exported component
 - Every export is compared with the editor frame by frame
+
+## Limits
+
+- No Swift export
+- Flutter and Android exports have not been run on a phone
+- Tested in Chromium only
+- Editing needs a window of 900 px or wider; smaller screens play documents
 
 ## Platforms and technology
 
