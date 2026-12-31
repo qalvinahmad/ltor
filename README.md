@@ -12,6 +12,8 @@
 - Bones, weights and two-bone IK
 - Timeline with easing, onion skin and looping
 - State machine with inputs, cross-fades and live preview
+- Artwork that follows the pointer and reacts part by part
+- A check for Claude Code and opencode on your computer
 - Data fields that become typed properties in the exported component
 - Every export is compared with the editor frame by frame
 - Light and dark, English and Indonesian; phones play documents, editing needs 900 px

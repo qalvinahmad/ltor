@@ -4,6 +4,9 @@ Notable changes to LtoR, newest first. Current version: 0.1.0.
 
 ## 2026-12-31
 
+- The flower follows the pointer, and its face, leaves, stem and pot each react when pressed
+- White background, and the flower is no longer cut off at the edge of its canvas
+- A check for Claude Code and opencode on your computer, through a small local script
 - Redesigned editor: the artwork is centred on the page without a frame, panels and tools float, grey throughout with red kept for time
 - Landing page with live documents: states, bones, easing and exported properties
 - Animation settings in one place, a lower panel that folds, new documents are transparent

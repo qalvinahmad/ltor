@@ -22,6 +22,8 @@ LtoR is a motion design editor for the browser that exports to React, Flutter an
 - Bones, weights and two-bone IK
 - Timeline with easing, onion skin and looping
 - State machine with inputs, cross-fades and live preview
+- Artwork that follows the pointer and reacts part by part
+- A check for Claude Code and opencode on your computer
 - Data fields that become typed properties in the exported component
 - Every export is compared with the editor frame by frame
 
